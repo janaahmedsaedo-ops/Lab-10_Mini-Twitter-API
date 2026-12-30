@@ -3,6 +3,8 @@
 Express + MongoDB (Mongoose) REST API, packaged with Docker, tested and checked by GitHub Actions,
 and deployed on Railway.
 
+**Live URL:** https://resilient-youth-production-a04e5f46.up.railway.app (try `/api/health` and `/posts`)
+
 ## Endpoints
 `GET /api/health` · `GET/POST /posts` · `GET/PUT/DELETE /posts/:id` · `GET/POST /posts/:postId/comments` · `PUT/DELETE /posts/:postId/comments/:commentId`
 
