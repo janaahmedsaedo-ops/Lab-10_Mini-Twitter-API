@@ -1,0 +1,23 @@
+# Starts the API and its own MongoDB with one command:
+#   docker compose up --build
+services:
+  api:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      # "mongo" is the name of the database service below.
+      # Inside Docker, services reach each other by service name.
+      MONGO_URI: mongodb://mongo:27017/mini-twitter
+    depends_on:
+      - mongo
+    restart: on-failure
+
+  mongo:
+    image: mongo:7
+    volumes:
+      - mongo-data:/data/db   # keeps the data when the container is removed
+
+volumes:
+  mongo-data:

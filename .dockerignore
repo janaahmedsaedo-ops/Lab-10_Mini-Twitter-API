@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+.github
+compose.yaml
+Dockerfile
+README.md
+*.test.js
